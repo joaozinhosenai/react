@@ -1,0 +1,83 @@
+.item {
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  transition: opacity 0.2s;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.checkbox {
+  margin-top: 3px;
+  cursor: pointer;
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.text {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.editBtn {
+  font-size: 12px;
+  padding: 3px 9px;
+  background: transparent;
+}
+
+.deleteBtn {
+  font-size: 12px;
+  padding: 3px 9px;
+  background: transparent;
+  color: #a32d2d;
+  border-color: #f09595;
+}
+
+.deleteBtn:hover {
+  background: #fcebeb;
+}
+
+.editInput {
+  width: 100%;
+  font-size: 14px;
+  padding: 6px 8px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background: #fff;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.editActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.saveBtn {
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  font-size: 13px;
+  padding: 5px 14px;
+  border-radius: 8px;
+}
+
+.saveBtn:hover {
+  background: #333;
+}

@@ -1,0 +1,35 @@
+.bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 5px 14px;
+  font-size: 13px;
+  background: transparent;
+  color: #666;
+  border-color: #ddd;
+}
+
+.btn.active {
+  background: #e6f1fb;
+  color: #0c447c;
+  border-color: #b5d4f4;
+  font-weight: 500;
+}
+
+.clearBtn {
+  margin-left: auto;
+  padding: 5px 14px;
+  font-size: 13px;
+  background: transparent;
+  color: #a32d2d;
+  border-color: #f09595;
+}
+
+.clearBtn:hover {
+  background: #fcebeb;
+}
